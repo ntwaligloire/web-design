@@ -1,0 +1,106 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Academics</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<h2>Academic Programs</h2>
+<ul>
+  <li>Primary Education</li>
+  <li>Ordinary Level (O'Level)</li>
+</ul>
+
+<a href="/">← Back Home</a>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'Level Academic Years</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background-color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        .academic-years {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .year-card {
+            background-color: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 140px;
+        }
+
+        .year-card h2 {
+            margin: 0 0 10px 0;
+            color: #007BFF;
+        }
+
+        .year-card p {
+            margin: 0 0 15px 0;
+            font-weight: bold;
+        }
+
+        .button-blue {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .button-blue:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>O'Level Academic Years</h1>
+</header>
+
+<div class="academic-years">
+    <% years.forEach(function(item) { %>
+        <div class="year-card">
+            <h2><%= item.grade %></h2>
+            <p><%= item.year %></p>
+            <form action="/apply/<%= item.grade %>" method="POST">
+                <button class="button-blue" type="submit">Apply</button>
+            </form>
+        </div>
+    <% }); %>
+</div>
+
+</body>
+</html>
